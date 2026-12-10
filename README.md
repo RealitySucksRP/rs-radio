@@ -1,7 +1,7 @@
 # RS Radio
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7706219"><img src="https://raw.githubusercontent.com/RealitySucksRP/rs-radio/main/docs/screenshots/preview-1.webp" alt="RS Radio cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7706219"><img src="docs/images/rs-release-cover.webp" alt="RS Radio cover preview" width="900"></a>
 </p>
 
 <p align="center">
